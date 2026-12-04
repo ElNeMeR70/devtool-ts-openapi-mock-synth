@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-openapi-mock-synth",
+  "version": "1.0.0",
+  "description": "OpenAPI 3.x Deterministic Mock Payload Generator",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-openapi-mock-synth": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-openapi-mock-synth"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
